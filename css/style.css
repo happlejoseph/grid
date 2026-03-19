@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 120px 1fr 80px;
+    grid-template-areas:"sidebar header"
+                        "sidebar main"
+                        "footer footer";
+    height: 100vh;            
+}
+
+.sidebar{
+    background-color: aqua;
+    grid-area: sidebar;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    gap: 50px;
+}
+
+.header{
+    background-color: rgb(0, 110, 255);
+    color: white;
+    grid-area: header;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.logo{
+    margin-bottom: 20px;
+}
+.logo img{
+    margin-top: 20px;
+    width: 80px;
+    height: auto;
+}
+
+.main{
+    background-color: azure;
+    grid-area: main;
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+}
+
+.section{
+    background-color: gainsboro;
+    color: black;
+    padding: 30px;
+    text-align: center;
+    border: 2px solid black;
+}
+section h2{
+    margin-bottom: 30px;
+}
+
+.footer{
+    grid-area: footer;
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    display: flex;
+}
+
+a{
+    color: aqua;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+button{
+    background-color: black;
+    border-radius: 20px;
+    width: 150px;
+    height: 30px;
+}
+
+.icon{
+    width: 50px;
+    height: auto;
+}
